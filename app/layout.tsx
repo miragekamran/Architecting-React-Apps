@@ -44,7 +44,7 @@ export default function RootLayout({
                       <Link href="/shop/cheesecakes">Cheesecakes</Link>
                     </li>
                     <li>
-                      <Link href="/shop/all">All Pies</Link>
+                      <Link href="/shop/al">All Pies</Link>
                     </li>
                   </ul>
                 </li>
